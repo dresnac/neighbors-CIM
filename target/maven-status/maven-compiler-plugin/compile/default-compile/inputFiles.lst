@@ -1,0 +1,11 @@
+/Users/andrescortese/Documents/ITBA/SDS/copia_sim/neighbors-cim/src/main/java/ar/edu/itba/sds/neighbors/Main.java
+/Users/andrescortese/Documents/ITBA/SDS/copia_sim/neighbors-cim/src/main/java/ar/edu/itba/sds/neighbors/cim/Cim.java
+/Users/andrescortese/Documents/ITBA/SDS/copia_sim/neighbors-cim/src/main/java/ar/edu/itba/sds/neighbors/cim/Grid.java
+/Users/andrescortese/Documents/ITBA/SDS/copia_sim/neighbors-cim/src/main/java/ar/edu/itba/sds/neighbors/geom/Geometry.java
+/Users/andrescortese/Documents/ITBA/SDS/copia_sim/neighbors-cim/src/main/java/ar/edu/itba/sds/neighbors/io/AgentsReader.java
+/Users/andrescortese/Documents/ITBA/SDS/copia_sim/neighbors-cim/src/main/java/ar/edu/itba/sds/neighbors/io/NeighborsWriter.java
+/Users/andrescortese/Documents/ITBA/SDS/copia_sim/neighbors-cim/src/main/java/ar/edu/itba/sds/neighbors/io/WallsReader.java
+/Users/andrescortese/Documents/ITBA/SDS/copia_sim/neighbors-cim/src/main/java/ar/edu/itba/sds/neighbors/model/Agent.java
+/Users/andrescortese/Documents/ITBA/SDS/copia_sim/neighbors-cim/src/main/java/ar/edu/itba/sds/neighbors/model/Neighbor.java
+/Users/andrescortese/Documents/ITBA/SDS/copia_sim/neighbors-cim/src/main/java/ar/edu/itba/sds/neighbors/model/NeighborType.java
+/Users/andrescortese/Documents/ITBA/SDS/copia_sim/neighbors-cim/src/main/java/ar/edu/itba/sds/neighbors/model/Wall.java
